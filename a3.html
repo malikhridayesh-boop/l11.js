@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="result1"></p>
+    <p id="result2"></p>
+    <p id="result3"></p>
+    <script>
+        var myObj={name:"Hridayesh malik",age:12,grade:7}
+        var myJSON=JSON.stringify(myObj);
+        var newObj=JSON.parse(myJSON);
+        document.getElementById("result1").innerHTML= "Name: "+newObj.name;
+        document.getElementById("result2").innerHTML = "Age: "+newObj.age;
+        document.getElementById("result3").innerHTML ="Grade: "+newObj.grade;
+    </script>
+</body>
+</html>
